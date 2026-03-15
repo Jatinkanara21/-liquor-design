@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Elysian Spirits</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body class="theme-1">
+
+    <!-- Global Layout Overlay for transitions -->
+    <div class="theme-transition-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo">Elysian<span>Spirits</span></div>
+        <nav>
+            <a href="index.html#hero">Home</a>
+            <a href="index.html#collection">Collection</a>
+            <a href="index.html#heritage">Heritage</a>
+        </nav>
+        <div class="controls">
+            <button id="theme-btn" aria-label="Switch Theme">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Themes</span>
+            </button>
+            <button id="cart-btn" aria-label="View Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-badge">0</span>
+            </button>
+            <button id="burger-btn" aria-label="Toggle Menu" class="mobile-only">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Theme Switcher Sidebar -->
+    <aside id="theme-sidebar">
+        <div class="sidebar-header">
+            <h3>Select Atmosphere</h3>
+            <button id="close-sidebar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="theme-list">
+            <!-- Populated by JS -->
+        </ul>
+    </aside>
+    <div id="sidebar-overlay"></div>
+
+    <!-- 404 Error Section -->
+    <section id="error-hero">
+        <div class="hero-content">
+            <h1 class="reveal active">404</h1>
+            <h2 class="reveal active">The Bottle is Empty</h2>
+            <p class="reveal active">The vintage page you are seeking has evaporated into the angels' share, or perhaps it never existed at all.</p>
+            <div class="hero-actions reveal active" style="justify-content: center;">
+                <a href="index.html" class="btn btn-primary" style="margin-right: 0;">Back to Lounge</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Elysian<span>Spirits</span></div>
+                <p>Curating exceptional taste experiences for the modern connoisseur.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="index.html#hero">Home</a>
+                <a href="index.html#collection">Collection</a>
+                <a href="index.html#heritage">Heritage</a>
+            </div>
+            <div class="footer-legal">
+                <h4>Information</h4>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elysian Spirits. All rights reserved. Please drink responsibly.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-only">
+        <nav class="mobile-nav">
+             <a href="index.html#hero">Home</a>
+             <a href="index.html#collection">Collection</a>
+             <a href="index.html#heritage">Heritage</a>
+             <a href="index.html#contact">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

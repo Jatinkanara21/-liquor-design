@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysian Spirits | Luxury Liquor</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="theme-1">
+
+    <!-- Global Layout Overlay for transitions -->
+    <div class="theme-transition-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo">Elm<span> Grove Liquor</span></div>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#heritage">Heritage</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="controls">
+            <button id="theme-btn" aria-label="Switch Theme">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Themes</span>
+            </button>
+            <button id="cart-btn" aria-label="View Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-badge">0</span>
+            </button>
+            <button id="burger-btn" aria-label="Toggle Menu" class="mobile-only">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Theme Switcher Sidebar -->
+    <aside id="theme-sidebar">
+        <div class="sidebar-header">
+            <h3>Select Atmosphere</h3>
+            <button id="close-sidebar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="theme-list">
+            <!-- Populated by JS -->
+        </ul>
+    </aside>
+    <div id="sidebar-overlay"></div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="reveal">The Art of <br>Fine Spirit</h1>
+            <p class="reveal">Crafted for those who appreciate the finer details. Experience a world of premium selection tailored to your taste.</p>
+            <div class="hero-actions reveal">
+                <a href="#collection" class="btn btn-primary">Explore Collection</a>
+                <a href="#heritage" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <!-- Background images swap on theme change for ultimate experience if desired, or stay consistent -->
+            <div class="hero-bg"></div>
+        </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section id="collection">
+        <div class="section-header">
+            <h2 class="reveal">Curated selection</h2>
+            <p class="reveal">Explore our top-tier bottles from across the globe.</p>
+        </div>
+        <div class="product-grid">
+            <!-- Card 1 -->
+            <div class="product-card reveal">
+                <div class="product-img-wrapper">
+                    <img src="images/whiskey.png" alt="Noble Reserve Whiskey">
+                    <div class="product-badge">Top Shelf</div>
+                </div>
+                <div class="product-info">
+                    <h3>Noble Reserve</h3>
+                    <span class="category">Aged Single Malt</span>
+                    <p>A smooth, full-bodied experience with notes of oak and dark chocolate.</p>
+                    <div class="product-footer">
+                        <span class="price">$120.00</span>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="product-card reveal">
+                <div class="product-img-wrapper">
+                    <img src="images/wine.png" alt="Grand Chateau Wine">
+                    <div class="product-badge">Vintage</div>
+                </div>
+                <div class="product-info">
+                    <h3>Grand Chateau</h3>
+                    <span class="category">Cabernet Sauvignon</span>
+                    <p>Rich and complex with aromas of blackberry, tobacco, and vanilla.</p>
+                    <div class="product-footer">
+                        <span class="price">$85.00</span>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="product-card reveal">
+                <div class="product-img-wrapper">
+                    <img src="images/gin.png" alt="Botanical Botanical Gin">
+                </div>
+                <div class="product-info">
+                    <h3>Aura Botanical</h3>
+                    <span class="category">Dry Craft Gin</span>
+                    <p>Infused with rare spices and CITrus, offering a refreshing finish.</p>
+                    <div class="product-footer">
+                        <span class="price">$55.00</span>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage Section -->
+    <section id="heritage">
+        <div class="heritage-container">
+            <div class="heritage-img reveal">
+                <!-- Large aesthetic image -->
+                <div class="img-frame"></div>
+            </div>
+            <div class="heritage-content reveal">
+                <span class="subtitle">Since 1892</span>
+                <h2>Crafted with Patience & Pride</h2>
+                <p>We believe that speed is the enemy of quality. Our distillation processes take time, utilizing copper stills and aged wooden barrels to achieve the perfect flavor profile.</p>
+                <ul class="heritage-perks">
+                    <li><i class="fa-solid fa-check"></i> Traditional copper distillation</li>
+                    <li><i class="fa-solid fa-check"></i> Slow maturation of aging process</li>
+                    <li><i class="fa-solid fa-check"></i> Sustainability sourced ingredients</li>
+                </ul>
+                <a href="#" class="btn btn-accent">Discover Our Process</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header">
+            <h2 class="reveal">Get in Touch</h2>
+            <p class="reveal">Connect with our sommeliers or send us a curated inquiry.</p>
+        </div>
+        <div class="contact-container reveal">
+            <form id="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Tell us what you are looking for..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Elysian<span>Spirits</span></div>
+                <p>Curating exceptional taste experiences for the modern connoisseur.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#hero">Home</a>
+                <a href="#collection">Collection</a>
+                <a href="#heritage">Heritage</a>
+            </div>
+            <div class="footer-legal">
+                <h4>Information</h4>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elysian Spirits. All rights reserved. Please drink responsibly.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-only">
+        <nav class="mobile-nav">
+             <a href="#hero">Home</a>
+             <a href="#collection">Collection</a>
+             <a href="#heritage">Heritage</a>
+             <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
