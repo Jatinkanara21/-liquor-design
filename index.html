@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,15 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body class="theme-1">
 
     <!-- Global Layout Overlay for transitions -->
@@ -20,7 +24,7 @@
 
     <!-- Navigation Header -->
     <header>
-        <div class="logo">Elm<span> Grove Liquor</span></div>
+        <div class="logo">Elysian<span> Spirits</span></div>
         <nav>
             <a href="#hero">Home</a>
             <a href="#collection">Collection</a>
@@ -58,9 +62,14 @@
 
     <!-- Hero Section -->
     <section id="hero">
+        <div class="orbs-container">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
         <div class="hero-content">
             <h1 class="reveal">The Art of <br>Fine Spirit</h1>
-            <p class="reveal">Crafted for those who appreciate the finer details. Experience a world of premium selection tailored to your taste.</p>
+            <p class="reveal">Crafted for those who appreciate the finer details. Experience a world of premium
+                selection tailored to your taste.</p>
             <div class="hero-actions reveal">
                 <a href="#collection" class="btn btn-primary">Explore Collection</a>
                 <a href="#heritage" class="btn btn-secondary">Our Story</a>
@@ -129,8 +138,97 @@
         </div>
     </section>
 
+    <!-- Mixology Section -->
+    <section id="mixology">
+        <div class="orbs-container">
+            <div class="orb orb-3"></div>
+            <div class="orb orb-4"></div>
+        </div>
+        <div class="section-header">
+            <h2 class="reveal">Signature Mixology</h2>
+            <p class="reveal">Crafted recipes featuring our premium collection.</p>
+        </div>
+        <div class="cocktail-grid">
+            <!-- Cocktail 1 -->
+            <div class="cocktail-card reveal">
+                <div class="cocktail-inner">
+                    <div class="cocktail-front">
+                        <img src="images/cocktail_whiskey.png" alt="The Golden Hour">
+                        <div class="cocktail-info">
+                            <h3>The Golden Hour</h3>
+                            <span class="category">Noble Reserve Whiskey</span>
+                        </div>
+                    </div>
+                    <div class="cocktail-back">
+                        <h3>The Golden Hour</h3>
+                        <ul>
+                            <li>2 oz Noble Reserve Whiskey</li>
+                            <li>0.75 oz Fresh Lemon Juice</li>
+                            <li>0.5 oz Honey Syrup</li>
+                            <li>2 dashes Orange Bitters</li>
+                        </ul>
+                        <div class="recipe-method">
+                            <h4>Method</h4>
+                            <p>Shake ingredients with ice for 15 seconds. Strain into a chilled coupe or rocks glass. Garnish with an orange twist.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Cocktail 2 -->
+            <div class="cocktail-card reveal">
+                <div class="cocktail-inner">
+                    <div class="cocktail-front">
+                        <img src="images/cocktail_wine.png" alt="The Grand Spritz">
+                        <div class="cocktail-info">
+                            <h3>The Grand Spritz</h3>
+                            <span class="category">Grand Chateau Wine</span>
+                        </div>
+                    </div>
+                    <div class="cocktail-back">
+                        <h3>The Grand Spritz</h3>
+                        <ul>
+                            <li>4 oz Grand Chateau Cabernet</li>
+                            <li>1 oz Campari</li>
+                            <li>2 oz Soda Water</li>
+                            <li>Orange Wheel</li>
+                        </ul>
+                        <div class="recipe-method">
+                            <h4>Method</h4>
+                            <p>Fill a large wine glass with ice. Pour ingredients and stir gently. Garnish with a fresh orange wheel.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Cocktail 3 -->
+            <div class="cocktail-card reveal">
+                <div class="cocktail-inner">
+                    <div class="cocktail-front">
+                        <img src="images/cocktail_gin.png" alt="Sapphire Mist">
+                        <div class="cocktail-info">
+                            <h3>Sapphire Mist</h3>
+                            <span class="category">Aura Botanical Gin</span>
+                        </div>
+                    </div>
+                    <div class="cocktail-back">
+                        <h3>Sapphire Mist</h3>
+                        <ul>
+                            <li>2 oz Aura Botanical Gin</li>
+                            <li>0.5 oz Elderflower Liqueur</li>
+                            <li>0.75 oz Lime Juice</li>
+                            <li>Sprig of Rosemary</li>
+                        </ul>
+                        <div class="recipe-method">
+                            <h4>Method</h4>
+                            <p>Shake gin, elderflower, and lime with ice. Strain into a glass. Slap rosemary to release aroma and garnish.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Heritage Section -->
-    <section id="heritage">
+    <section id="heritage" class="dark-section">
         <div class="heritage-container">
             <div class="heritage-img reveal">
                 <!-- Large aesthetic image -->
@@ -139,7 +237,8 @@
             <div class="heritage-content reveal">
                 <span class="subtitle">Since 1892</span>
                 <h2>Crafted with Patience & Pride</h2>
-                <p>We believe that speed is the enemy of quality. Our distillation processes take time, utilizing copper stills and aged wooden barrels to achieve the perfect flavor profile.</p>
+                <p>We believe that speed is the enemy of quality. Our distillation processes take time, utilizing copper
+                    stills and aged wooden barrels to achieve the perfect flavor profile.</p>
                 <ul class="heritage-perks">
                     <li><i class="fa-solid fa-check"></i> Traditional copper distillation</li>
                     <li><i class="fa-solid fa-check"></i> Slow maturation of aging process</li>
@@ -173,10 +272,10 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="dark-section">
         <div class="footer-grid">
             <div class="footer-brand">
-                <div class="logo">Elysian<span>Spirits</span></div>
+                <div class="logo">Elysian<span> Spirits</span></div>
                 <p>Curating exceptional taste experiences for the modern connoisseur.</p>
             </div>
             <div class="footer-links">
@@ -200,14 +299,15 @@
     <!-- Mobile Menu Overlay -->
     <div id="mobile-menu" class="mobile-only">
         <nav class="mobile-nav">
-             <a href="#hero">Home</a>
-             <a href="#collection">Collection</a>
-             <a href="#heritage">Heritage</a>
-             <a href="#contact">Contact</a>
+            <a href="#hero">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#heritage">Heritage</a>
+            <a href="#contact">Contact</a>
         </nav>
     </div>
 
     <!-- Script -->
     <script src="script.js"></script>
 </body>
+
 </html>

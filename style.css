@@ -4,166 +4,16 @@
 
 /* --- Theme Declarations --- */
 :root {
-    /* Default: Option 1 (Black + Gold + Cream) */
-    --bg-color: #0B0B0B;
+    --bg-color: #FFFFFF;
+    --dark-bg: #0B0B0B; /* To hold dynamic dark-frame color */
     --accent-color: #D4AF37;
-    --secondary-color: var(--accent-color); /* Fallback for older themes */
-    --text-color: #F5F5DC;
-    --surface-bg: rgba(255, 255, 255, 0.03);
-    --surface-accent: rgba(212, 175, 55, 0.1);
-    --glass-bg: rgba(11, 11, 11, 0.8);
+    --secondary-color: var(--accent-color);
+    --text-color: #1A1A1A;
+    --surface-bg: rgba(0, 0, 0, 0.03);
+    --surface-accent: rgba(0, 0, 0, 0.05);
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --border-color: rgba(0, 0, 0, 0.08);
     --transition-speed: 0.4s;
-}
-
-/* Theme 1: Black Luxury */
-body.theme-1 {
-    --bg-color: #0B0B0B; --accent-color: #D4AF37; --secondary-color: #2B2B2B; --text-color: #F5F5F5;
-    --surface-bg: rgba(43, 43, 43, 0.1); --glass-bg: rgba(11, 11, 11, 0.85);
-}
-/* Theme 2: Burgundy Wine */
-body.theme-2 {
-    --bg-color: #4B0F19; --accent-color: #C9A227; --secondary-color: #7B1E3D; --text-color: #FFF8E7;
-    --surface-bg: rgba(123, 30, 61, 0.1); --glass-bg: rgba(75, 15, 25, 0.85);
-}
-/* Theme 3: Navy Premium */
-body.theme-3 {
-    --bg-color: #0A1F44; --accent-color: #B87333; --secondary-color: #1E3A5F; --text-color: #FFFFFF;
-    --surface-bg: rgba(30, 58, 95, 0.1); --glass-bg: rgba(10, 31, 68, 0.85);
-}
-/* Theme 4: Whiskey Amber */
-body.theme-4 {
-    --bg-color: #1C1C1C; --accent-color: #FFBF00; --secondary-color: #5C4033; --text-color: #EAEAEA;
-    --surface-bg: rgba(92, 64, 51, 0.1); --glass-bg: rgba(28, 28, 28, 0.85);
-}
-/* Theme 5: Dark Green Distillery */
-body.theme-5 {
-    --bg-color: #0F3D2E; --accent-color: #C9A227; --secondary-color: #2E7D32; --text-color: #F5F5DC;
-    --surface-bg: rgba(46, 125, 50, 0.1); --glass-bg: rgba(15, 61, 46, 0.85);
-}
-/* Theme 6: Matte Black & Bronze */
-body.theme-6 {
-    --bg-color: #121212; --accent-color: #CD7F32; --secondary-color: #333333; --text-color: #FAF9F6;
-    --surface-bg: rgba(51, 51, 51, 0.1); --glass-bg: rgba(18, 18, 18, 0.85);
-}
-/* Theme 7: Purple Luxury Vodka */
-body.theme-7 {
-    --bg-color: #2B0A3D; --accent-color: #B76E79; --secondary-color: #4A148C; --text-color: #FFFFFF;
-    --surface-bg: rgba(74, 20, 140, 0.1); --glass-bg: rgba(43, 10, 61, 0.85);
-}
-/* Theme 8: Coffee Barrel Theme */
-body.theme-8 {
-    --bg-color: #3B2F2F; --accent-color: #D4AF37; --secondary-color: #6F4E37; --text-color: #F4E1C1;
-    --surface-bg: rgba(111, 78, 55, 0.1); --glass-bg: rgba(59, 47, 47, 0.85);
-}
-/* Theme 9: Midnight Club */
-body.theme-9 {
-    --bg-color: #191970; --accent-color: #FFB300; --secondary-color: #0D47A1; --text-color: #E3F2FD;
-    --surface-bg: rgba(13, 71, 161, 0.1); --glass-bg: rgba(25, 25, 112, 0.85);
-}
-/* Theme 10: Crimson Bar */
-body.theme-10 {
-    --bg-color: #000000; --accent-color: #990000; --secondary-color: #C0C0C0; --text-color: #FFFFFF;
-    --surface-bg: rgba(192, 192, 192, 0.1); --glass-bg: rgba(0, 0, 0, 0.85);
-}
-/* Theme 11: Champagne Gold */
-body.theme-11 {
-    --bg-color: #2D2D2D; --accent-color: #F7E7CE; --secondary-color: #C0C0C0; --text-color: #FFFFFF;
-    --surface-bg: rgba(192, 192, 192, 0.1); --glass-bg: rgba(45, 45, 45, 0.85);
-}
-/* Theme 12: Teal Cocktail */
-body.theme-12 {
-    --bg-color: #0F172A; --accent-color: #14B8A6; --secondary-color: #0EA5E9; --text-color: #F8FAFC;
-    --surface-bg: rgba(14, 165, 233, 0.1); --glass-bg: rgba(15, 23, 42, 0.85);
-}
-/* Theme 13: Neon Night Bar */
-body.theme-13 {
-    --bg-color: #0F0F0F; --accent-color: #FF2E63; --secondary-color: #08D9D6; --text-color: #EAEAEA;
-    --surface-bg: rgba(8, 217, 214, 0.1); --glass-bg: rgba(15, 15, 15, 0.85);
-}
-/* Theme 14: Vintage Distillery */
-body.theme-14 {
-    --bg-color: #2C1810; --accent-color: #C6A664; --secondary-color: #8B7355; --text-color: #F5F5DC;
-    --surface-bg: rgba(139, 115, 85, 0.1); --glass-bg: rgba(44, 24, 16, 0.85);
-}
-/* Theme 15: Royal Blue Premium */
-body.theme-15 {
-    --bg-color: #0D1B2A; --accent-color: #E0A800; --secondary-color: #415A77; --text-color: #FFFFFF;
-    --surface-bg: rgba(65, 90, 119, 0.1); --glass-bg: rgba(13, 27, 42, 0.85);
-}
-/* Theme 16: Emerald Luxury */
-body.theme-16 {
-    --bg-color: #022F2F; --accent-color: #D4AF37; --secondary-color: #006D5B; --text-color: #F0FDF4;
-    --surface-bg: rgba(0, 109, 91, 0.1); --glass-bg: rgba(2, 47, 47, 0.85);
-}
-/* Theme 17: Sunset Rum */
-body.theme-17 {
-    --bg-color: #1F2937; --accent-color: #F97316; --secondary-color: #B45309; --text-color: #F9FAFB;
-    --surface-bg: rgba(180, 83, 9, 0.1); --glass-bg: rgba(31, 41, 55, 0.85);
-}
-/* Theme 18: Arctic Vodka */
-body.theme-18 {
-    --bg-color: #0F172A; --accent-color: #38BDF8; --secondary-color: #94A3B8; --text-color: #FFFFFF;
-    --surface-bg: rgba(148, 163, 184, 0.1); --glass-bg: rgba(15, 23, 42, 0.85);
-}
-/* Theme 19: Luxury Black Red */
-body.theme-19 {
-    --bg-color: #111111; --accent-color: #E11D48; --secondary-color: #6B7280; --text-color: #F9FAFB;
-    --surface-bg: rgba(107, 114, 128, 0.1); --glass-bg: rgba(17, 17, 17, 0.85);
-}
-/* Theme 20: Golden Barrel */
-body.theme-20 {
-    --bg-color: #1A1A1A; --accent-color: #FFD700; --secondary-color: #8B6F47; --text-color: #FAF9F6;
-    --surface-bg: rgba(139, 111, 71, 0.1); --glass-bg: rgba(26, 26, 26, 0.85);
-}
-/* Theme 21: Rose Gold Quartz */
-body.theme-21 {
-    --bg-color: #1A1115; --accent-color: #B76E79; --secondary-color: #4A2A35; --text-color: #FDF5F6;
-    --surface-bg: rgba(74, 42, 53, 0.1); --glass-bg: rgba(26, 17, 21, 0.85);
-}
-/* Theme 22: Midnight Aurora */
-body.theme-22 {
-    --bg-color: #051025; --accent-color: #00D2D3; --secondary-color: #0A2E5C; --text-color: #E0F7FA;
-    --surface-bg: rgba(10, 46, 92, 0.1); --glass-bg: rgba(5, 16, 37, 0.85);
-}
-/* Theme 23: Platinum Ice */
-body.theme-23 {
-    --bg-color: #0D1117; --accent-color: #E2E8F0; --secondary-color: #1F2937; --text-color: #F8FAFC;
-    --surface-bg: rgba(31, 41, 55, 0.1); --glass-bg: rgba(13, 17, 23, 0.85);
-}
-/* Theme 24: Dark Chocolate Truffle */
-body.theme-24 {
-    --bg-color: #1C1310; --accent-color: #D4AF37; --secondary-color: #4E342E; --text-color: #FFF5EC;
-    --surface-bg: rgba(78, 52, 46, 0.1); --glass-bg: rgba(28, 19, 16, 0.85);
-}
-/* Theme 25: Emerald Jade */
-body.theme-25 {
-    --bg-color: #002B1B; --accent-color: #50C878; --secondary-color: #004B32; --text-color: #EAFDEF;
-    --surface-bg: rgba(0, 75, 50, 0.1); --glass-bg: rgba(0, 43, 27, 0.85);
-}
-/* Theme 26: Vintage Leather */
-body.theme-26 {
-    --bg-color: #241812; --accent-color: #B87333; --secondary-color: #5D4037; --text-color: #FBE9E7;
-    --surface-bg: rgba(93, 64, 55, 0.1); --glass-bg: rgba(36, 24, 18, 0.85);
-}
-/* Theme 27: Sapphire Star */
-body.theme-27 {
-    --bg-color: #08132A; --accent-color: #4488FF; --secondary-color: #12264F; --text-color: #E6F0FF;
-    --surface-bg: rgba(18, 38, 79, 0.1); --glass-bg: rgba(8, 19, 42, 0.85);
-}
-/* Theme 28: Golden Olive */
-body.theme-28 {
-    --bg-color: #181C14; --accent-color: #9BA859; --secondary-color: #2C3322; --text-color: #F2F5E8;
-    --surface-bg: rgba(44, 51, 34, 0.1); --glass-bg: rgba(24, 28, 20, 0.85);
-}
-/* Theme 29: Black Ruby */
-body.theme-29 {
-    --bg-color: #0C0204; --accent-color: #9B111E; --secondary-color: #2A040A; --text-color: #FFE6E6;
-    --surface-bg: rgba(42, 4, 10, 0.1); --glass-bg: rgba(12, 2, 4, 0.85);
-}
-/* Theme 30: Crystal Silver */
-body.theme-30 {
-    --bg-color: #1A1D20; --accent-color: #BAC4C8; --secondary-color: #343A40; --text-color: #F8F9FA;
-    --surface-bg: rgba(52, 58, 64, 0.1); --glass-bg: rgba(26, 29, 32, 0.85);
 }
 
 /* --- Base Styles --- */
@@ -195,6 +45,25 @@ a {
     transition: color 0.3s ease;
 }
 
+/* --- Dark Section Helper --- */
+.dark-section {
+    background-color: var(--dark-bg) !important;
+    color: #FFFFFF !important;
+}
+.dark-section h1, .dark-section h2, .dark-section h3 {
+    color: #FFFFFF !important;
+}
+.dark-section p {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+.dark-section .category {
+    color: var(--accent-color) !important;
+}
+.dark-section .btn-secondary {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    color: #FFFFFF !important;
+}
+
 /* --- Navigation --- */
 header {
     position: fixed;
@@ -203,18 +72,24 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: var(--glass-bg);
+    background: var(--dark-bg); /* Use dynamic theme frame */
     backdrop-filter: blur(10px);
     z-index: 1000;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     transition: background-color var(--transition-speed) ease;
+}
+header .logo {
+    color: #FFFFFF;
+}
+header nav a {
+    color: rgba(255, 255, 255, 0.8);
 }
 
 /* --- Sticky Header State --- */
 header.scrolled {
     padding: 0.8rem 4rem;
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
-    background: var(--glass-bg);
+    background: var(--dark-bg);
     backdrop-filter: blur(15px);
 }
 
@@ -241,7 +116,7 @@ nav a {
     text-transform: uppercase;
     font-size: 0.85rem;
     letter-spacing: 2px;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(0, 0, 0, 0.7);
     font-weight: 600;
 }
 
@@ -385,7 +260,7 @@ nav a:hover {
 .btn-secondary {
     background-color: transparent;
     color: var(--text-color);
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    border: 1px solid var(--border-color);
 }
 
 .btn-secondary:hover {
@@ -419,17 +294,18 @@ nav a:hover {
 }
 
 .product-card {
-    background: var(--surface-bg);
-    border-radius: 8px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--border-color);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     cursor: pointer;
 }
 
 .product-card:hover {
-    transform: translateY(-12px);
-    box-shadow: 0 20px 50px -15px var(--accent-color);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 45px -15px var(--accent-color);
     border-color: var(--accent-color);
 }
 
@@ -503,7 +379,7 @@ nav a:hover {
 
 .add-btn {
     background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--border-color);
     color: var(--text-color);
     width: 35px; height: 35px;
     border-radius: 50%;
@@ -529,7 +405,7 @@ nav a:hover {
     padding: 2rem;
     box-shadow: -10px 0 30px rgba(0,0,0,0.5);
     transition: right 0.4s ease;
-    border-left: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
 }
@@ -576,8 +452,8 @@ nav a:hover {
     margin-bottom: 0.8rem;
     border-radius: 8px;
     cursor: pointer;
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.03);
+    background: var(--surface-bg);
+    border: 1px solid var(--border-color);
     transition: all 0.2s ease;
 }
 
@@ -802,7 +678,7 @@ nav a:hover {
     background: var(--surface-bg);
     padding: 3rem;
     border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
     backdrop-filter: blur(10px);
 }
 
@@ -814,8 +690,8 @@ nav a:hover {
 #contact-form textarea {
     width: 100%;
     padding: 1rem;
-    background: rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.1);
     border-radius: 6px;
     color: var(--text-color);
     font-family: 'Inter', sans-serif;
@@ -839,4 +715,178 @@ nav a:hover {
     .contact-container {
         padding: 2rem 1.5rem;
     }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2.5rem;
+    }
+}
+
+/* --- Mixology (Cocktail Grid) --- */
+#mixology {
+    padding: 6rem 4rem;
+    background: var(--dark-bg); /* Dark immersion anchor */
+}
+
+.cocktail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+}
+
+.cocktail-card {
+    perspective: 1000px;
+    height: 450px;
+    cursor: pointer;
+}
+
+.cocktail-inner {
+    position: relative;
+    width: 100%; height: 100%;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+.cocktail-card:hover .cocktail-inner {
+    transform: rotateY(180deg);
+}
+
+.cocktail-front, .cocktail-back {
+    position: absolute;
+    width: 100%; height: 100%;
+    backface-visibility: hidden;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.cocktail-front img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.cocktail-card:hover .cocktail-front img {
+    transform: scale(1.05);
+}
+
+.cocktail-info {
+    position: absolute;
+    bottom: 0; left: 0; width: 100%;
+    padding: 2.5rem 2rem;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    text-align: left;
+    color: #ffffff;
+}
+
+.cocktail-info h3 {
+    font-size: 1.8rem; margin-bottom: 0.3rem;
+}
+
+.cocktail-back {
+    background: var(--glass-bg);
+    backdrop-filter: blur(25px);
+    transform: rotateY(180deg);
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--text-color);
+}
+
+.cocktail-back h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+.cocktail-back ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+.cocktail-back ul li {
+    margin-bottom: 0.6rem;
+    font-size: 0.92rem;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.cocktail-back ul li::before {
+    content: "•";
+    color: var(--accent-color);
+    position: absolute; left: 0;
+    font-size: 1.2rem;
+}
+
+.recipe-method h4 {
+    font-size: 0.95rem; margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 1px;
+}
+
+.recipe-method p {
+    font-size: 0.88rem; opacity: 0.8; line-height: 1.5;
+}
+
+/* --- Ambient Orbs & Vibrant Typography --- */
+.orbs-container {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 0; overflow: hidden;
+    pointer-events: none;
+}
+
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    animation: floatOrb 20s ease-in-out infinite;
+    mix-blend-mode: screen; /* beautiful overlay */
+}
+
+.orb-1 {
+    width: 450px; height: 450px;
+    background: rgba(var(--accent-rgb), 0.22);
+    top: -120px; right: -120px;
+}
+
+.orb-2 {
+    width: 320px; height: 320px;
+    background: rgba(var(--accent-rgb), 0.12);
+    bottom: -60px; left: -60px;
+    animation-delay: -5s;
+    animation-duration: 25s;
+}
+
+.orb-3 {
+    width: 380px; height: 380px;
+    background: rgba(var(--accent-rgb), 0.18);
+    top: -80px; left: -80px;
+}
+
+.orb-4 {
+    width: 400px; height: 400px;
+    background: rgba(var(--accent-rgb), 0.15);
+    bottom: -100px; right: -80px;
+    animation-delay: -8s;
+}
+
+@keyframes floatOrb {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(40px, -60px) scale(1.08); }
+    66% { transform: translate(-30px, 30px) scale(0.95); }
+}
+
+/* Gradient text updates */
+.hero-content h1, .section-header h2 {
+    background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Correct fallback for headers in text blocks where clipping isn't suitable */
+.light-section h2 {
+    display: block;
 }

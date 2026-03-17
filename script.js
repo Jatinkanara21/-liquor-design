@@ -3,36 +3,36 @@
 // =========================================
 
 const themes = [
-    { id: 1, name: "Black Luxury", bg: "#0B0B0B", accent: "#D4AF37", secondary: "#2B2B2B", text: "#F5F5F5" },
-    { id: 2, name: "Burgundy Wine", bg: "#4B0F19", accent: "#C9A227", secondary: "#7B1E3D", text: "#FFF8E7" },
-    { id: 3, name: "Navy Premium", bg: "#0A1F44", accent: "#B87333", secondary: "#1E3A5F", text: "#FFFFFF" },
-    { id: 4, name: "Whiskey Amber", bg: "#1C1C1C", accent: "#FFBF00", secondary: "#5C4033", text: "#EAEAEA" },
-    { id: 5, name: "Dark Green Distillery", bg: "#0F3D2E", accent: "#C9A227", secondary: "#2E7D32", text: "#F5F5DC" },
-    { id: 6, name: "Matte Black & Bronze", bg: "#121212", accent: "#CD7F32", secondary: "#333333", text: "#FAF9F6" },
-    { id: 7, name: "Purple Luxury Vodka", bg: "#2B0A3D", accent: "#B76E79", secondary: "#4A148C", text: "#FFFFFF" },
-    { id: 8, name: "Coffee Barrel Theme", bg: "#3B2F2F", accent: "#D4AF37", secondary: "#6F4E37", text: "#F4E1C1" },
-    { id: 9, name: "Midnight Club", bg: "#191970", accent: "#FFB300", secondary: "#0D47A1", text: "#E3F2FD" },
-    { id: 10, name: "Crimson Bar", bg: "#000000", accent: "#990000", secondary: "#C0C0C0", text: "#FFFFFF" },
-    { id: 11, name: "Champagne Gold", bg: "#2D2D2D", accent: "#F7E7CE", secondary: "#C0C0C0", text: "#FFFFFF" },
-    { id: 12, name: "Teal Cocktail", bg: "#0F172A", accent: "#14B8A6", secondary: "#0EA5E9", text: "#F8FAFC" },
-    { id: 13, name: "Neon Night Bar", bg: "#0F0F0F", accent: "#FF2E63", secondary: "#08D9D6", text: "#EAEAEA" },
-    { id: 14, name: "Vintage Distillery", bg: "#2C1810", accent: "#C6A664", secondary: "#8B7355", text: "#F5F5DC" },
-    { id: 15, name: "Royal Blue Premium", bg: "#0D1B2A", accent: "#E0A800", secondary: "#415A77", text: "#FFFFFF" },
-    { id: 16, name: "Emerald Luxury", bg: "#022F2F", accent: "#D4AF37", secondary: "#006D5B", text: "#F0FDF4" },
-    { id: 17, name: "Sunset Rum", bg: "#1F2937", accent: "#F97316", secondary: "#B45309", text: "#F9FAFB" },
-    { id: 18, name: "Arctic Vodka", bg: "#0F172A", accent: "#38BDF8", secondary: "#94A3B8", text: "#FFFFFF" },
-    { id: 19, name: "Luxury Black Red", bg: "#111111", accent: "#E11D48", secondary: "#6B7280", text: "#F9FAFB" },
-    { id: 20, name: "Golden Barrel", bg: "#1A1A1A", accent: "#FFD700", secondary: "#8B6F47", text: "#FAF9F6" },
-    { id: 21, name: "Rose Gold Quartz", bg: "#1A1115", accent: "#B76E79", secondary: "#4A2A35", text: "#FDF5F6" },
-    { id: 22, name: "Midnight Aurora", bg: "#051025", accent: "#00D2D3", secondary: "#0A2E5C", text: "#E0F7FA" },
-    { id: 23, name: "Platinum Ice", bg: "#0D1117", accent: "#E2E8F0", secondary: "#1F2937", text: "#F8FAFC" },
-    { id: 24, name: "Dark Chocolate Truffle", bg: "#1C1310", accent: "#D4AF37", secondary: "#4E342E", text: "#FFF5EC" },
-    { id: 25, name: "Emerald Jade", bg: "#002B1B", accent: "#50C878", secondary: "#004B32", text: "#EAFDEF" },
-    { id: 26, name: "Vintage Leather", bg: "#241812", accent: "#B87333", secondary: "#5D4037", text: "#FBE9E7" },
-    { id: 27, name: "Sapphire Star", bg: "#08132A", accent: "#4488FF", secondary: "#12264F", text: "#E6F0FF" },
-    { id: 28, name: "Golden Olive", bg: "#181C14", accent: "#9BA859", secondary: "#2C3322", text: "#F2F5E8" },
-    { id: 29, name: "Black Ruby", bg: "#0C0204", accent: "#9B111E", secondary: "#2A040A", text: "#FFE6E6" },
-    { id: 30, name: "Crystal Silver", bg: "#1A1D20", accent: "#BAC4C8", secondary: "#343A40", text: "#F8F9FA" }
+    { id: 1, name: "Gold Premium", bg: "#FFFFFF", darkBg: "#0A0A0A", accent: "#D4AF37", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 2, name: "Midnight Obsidian", bg: "#0C0C0C", darkBg: "#050505", accent: "#D4AF37", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 3, name: "Navy Elegance", bg: "#0A192F", darkBg: "#020C1B", accent: "#64FFDA", secondary: "#D4AF37", text: "#FFFFFF", isDark: true },
+    { id: 4, name: "Champagne Pearl", bg: "#FDFBF7", darkBg: "#2D2D2D", accent: "#A67B5B", secondary: "#332219", text: "#1A1A1A", isDark: false },
+    { id: 5, name: "Emerald Sage", bg: "#061A14", darkBg: "#020A08", accent: "#52B788", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 6, name: "Rose Blush", bg: "#FDF3F5", darkBg: "#1A1115", accent: "#ECA1AC", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 7, name: "Neon Cypher", bg: "#05050A", darkBg: "#000000", accent: "#00E5FF", secondary: "#FF007F", text: "#FFFFFF", isDark: true },
+    { id: 8, name: "Slate Blue", bg: "#FFFFFF", darkBg: "#101620", accent: "#708090", secondary: "#D4AF37", text: "#1A1A1A", isDark: false },
+    { id: 9, name: "Lavender Silk", bg: "#F9F5FF", darkBg: "#1A0826", accent: "#9370DB", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 10, name: "Deep Ruby", bg: "#1A0507", darkBg: "#0A0203", accent: "#DC143C", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 11, name: "Teal Breeze", bg: "#041F1E", darkBg: "#02100F", accent: "#00E5E5", secondary: "#D4AF37", text: "#FFFFFF", isDark: true },
+    { id: 12, name: "Plum Satin", bg: "#140114", darkBg: "#0A000A", accent: "#DDA0DD", secondary: "#D4AF37", text: "#FFFFFF", isDark: true },
+    { id: 13, name: "Mint Frost", bg: "#F5FFF9", darkBg: "#0B1A12", accent: "#2E8B57", secondary: "#333333", text: "#1A1A1A", isDark: false },
+    { id: 14, name: "Charcoal Mist", bg: "#1A1B1E", darkBg: "#0F1012", accent: "#007BFF", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 15, name: "Amber Whiskey", bg: "#140B02", darkBg: "#0A0501", accent: "#FF8C00", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 16, name: "Sky Azure", bg: "#F0F8FF", darkBg: "#051624", accent: "#007FFF", secondary: "#D4AF37", text: "#1A1A1A", isDark: false },
+    { id: 17, name: "Lilac Whisper", bg: "#F8F0FA", darkBg: "#140F1A", accent: "#C8A2C8", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 18, name: "Olive Grove", bg: "#FFFFFF", darkBg: "#12140D", accent: "#808000", secondary: "#D4AF37", text: "#1A1A1A", isDark: false },
+    { id: 19, name: "Tuscan Sun", bg: "#FFFBF2", darkBg: "#1C1507", accent: "#FFA500", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 20, name: "Silver Frost", bg: "#F5F5F5", darkBg: "#171B1C", accent: "#696969", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 21, name: "Peacock Velvet", bg: "#011214", darkBg: "#000A0B", accent: "#00BCD4", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 22, name: "Burgundy Silk", bg: "#110004", darkBg: "#070002", accent: "#FF1493", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 23, name: "Pearl Oyster", bg: "#FFFEE0", darkBg: "#1E1A17", accent: "#D4AF37", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 24, name: "Forest Fern", bg: "#040D04", darkBg: "#010501", accent: "#7FFF00", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 25, name: "Ocean Spray", bg: "#011012", darkBg: "#000809", accent: "#00FFFF", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 26, name: "Marigold Glow", bg: "#FFFBF0", darkBg: "#1C1103", accent: "#FF8C00", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 27, name: "Vibes Pink", bg: "#0D0106", darkBg: "#050002", accent: "#FF1493", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 28, name: "Mocha Swirl", bg: "#FDF5E6", darkBg: "#1C1107", accent: "#8B4513", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false },
+    { id: 29, name: "Midnight Blue", bg: "#02020D", darkBg: "#010106", accent: "#4169E1", secondary: "#FFFFFF", text: "#FFFFFF", isDark: true },
+    { id: 30, name: "Platinum Ice", bg: "#EAEFF2", darkBg: "#0D1117", accent: "#2F353A", secondary: "#1A1A1A", text: "#1A1A1A", isDark: false }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -90,17 +90,46 @@ function setupThemeSwitcher() {
 }
 
 function applyTheme(id) {
+    const theme = themes.find(t => t.id === id) || themes[0];
+    const root = document.documentElement;
     const body = document.body;
-    // Remove all theme classes
-    body.className = body.className.split(" ").filter(c => !c.startsWith("theme-")).join(" ");
-    // Add new
-    body.classList.add(`theme-${id}`);
+
+    root.style.setProperty('--bg-color', theme.bg);
+    root.style.setProperty('--text-color', theme.text);
+    root.style.setProperty('--accent-color', theme.accent);
+    root.style.setProperty('--secondary-color', theme.secondary || theme.accent);
+    root.style.setProperty('--dark-bg', theme.darkBg || '#000000');
+
+    // Dynamic surfaces based on theme type (Dark/Light)
+    if (theme.isDark) {
+        root.style.setProperty('--glass-bg', 'rgba(0, 0, 0, 0.7)');
+        root.style.setProperty('--surface-bg', 'rgba(255, 255, 255, 0.05)');
+        root.style.setProperty('--surface-accent', 'rgba(255, 255, 255, 0.08)');
+        root.style.setProperty('--border-color', 'rgba(255, 255, 255, 0.08)');
+        body.classList.add('theme-dark');
+    } else {
+        root.style.setProperty('--glass-bg', 'rgba(255, 255, 255, 0.85)');
+        root.style.setProperty('--surface-bg', 'rgba(0, 0, 0, 0.03)');
+        root.style.setProperty('--surface-accent', 'rgba(0, 0, 0, 0.05)');
+        root.style.setProperty('--border-color', 'rgba(0, 0, 0, 0.08)');
+        body.classList.remove('theme-dark');
+    }
+
+    root.style.setProperty('--accent-rgb', hexToRgb(theme.accent));
+
     localStorage.setItem("selectedTheme", id);
 
     // Optional: Flash overlay for transition effect
     const overlay = document.querySelector(".theme-transition-overlay");
-    overlay.style.opacity = "1";
-    setTimeout(() => { overlay.style.opacity = "0"; }, 300);
+    if (overlay) {
+        overlay.style.opacity = "1";
+        setTimeout(() => { overlay.style.opacity = "0"; }, 300);
+    }
+}
+
+function hexToRgb(hex) {
+    var result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+    return result ? `${parseInt(result[1], 16)}, ${parseInt(result[2], 16)}, ${parseInt(result[3], 16)}` : "212, 175, 55";
 }
 
 /* Intersection Observer for reveal animations */
